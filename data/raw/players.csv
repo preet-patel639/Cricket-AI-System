@@ -1,0 +1,46 @@
+player_id,name,team,matches_played,runs,wickets,average,strike_rate,role
+1,Virat Kohli,India,120,5800,0,58.00,93.5,Batsman
+2,Rohit Sharma,India,115,4900,0,45.79,89.2,Batsman
+3,Steve Smith,Australia,110,5200,0,54.17,85.1,Batsman
+4,Joe Root,England,118,5600,0,52.83,87.4,Batsman
+5,Babar Azam,Pakistan,95,4200,0,50.60,88.0,Batsman
+6,Kane Williamson,New Zealand,104,4650,0,47.93,83.6,Batsman
+7,David Warner,Australia,108,4800,0,45.71,91.3,Batsman
+8,Quinton de Kock,South Africa,96,3900,0,42.39,88.7,Wicket-keeper Batsman
+9,KL Rahul,India,88,3600,0,41.86,88.5,Batsman
+10,Chris Gayle,West Indies,80,3200,0,40.00,95.2,Batsman
+11,Jasprit Bumrah,India,82,150,180,25.30,0,Bowler
+12,Mitchell Starc,Australia,88,200,210,23.15,0,Bowler
+13,James Anderson,England,100,320,250,22.80,0,Bowler
+14,Trent Boult,New Zealand,78,180,185,24.60,0,Bowler
+15,Shaheen Afridi,Pakistan,70,140,175,22.40,0,Bowler
+16,Kagiso Rabada,South Africa,72,120,190,21.90,0,Bowler
+17,Pat Cummins,Australia,80,280,200,23.40,0,All-rounder
+18,Ravindra Jadeja,India,92,2400,150,30.00,82.4,All-rounder
+19,Ben Stokes,England,95,3800,120,42.22,80.3,All-rounder
+20,Hardik Pandya,India,78,2000,95,30.77,95.6,All-rounder
+21,Shakib Al Hasan,Bangladesh,92,3200,210,38.10,78.5,All-rounder
+22,Andre Russell,West Indies,76,1950,130,32.50,148.2,All-rounder
+23,Mohammad Shami,India,78,150,160,24.50,0,Bowler
+24,Stuart Broad,England,89,800,220,23.60,0,Bowler
+25,Adam Zampa,Australia,65,200,140,26.10,0,Bowler
+26,KS Bharat,India,42,1200,0,35.50,78.4,Wicket-keeper Batsman
+27,Shubman Gill,India,52,2100,0,46.67,86.3,Batsman
+28,Rishabh Pant,India,60,2200,0,40.74,128.7,Wicket-keeper Batsman
+29,Suryakumar Yadav,India,55,1800,0,45.00,175.4,Batsman
+30,Marnus Labuschagne,Australia,68,3100,0,49.21,83.1,Batsman
+31,Dawid Malan,England,60,2400,0,42.86,82.5,Batsman
+32,Faf du Plessis,South Africa,98,3850,0,42.31,88.6,Batsman
+33,Shan Masood,Pakistan,72,2800,0,41.18,77.2,Batsman
+34,Devon Conway,New Zealand,55,2200,0,46.81,82.1,Wicket-keeper Batsman
+35,Shai Hope,West Indies,68,2600,0,40.63,78.4,Batsman
+36,Yashasvi Jaiswal,India,30,1400,0,51.85,89.1,Batsman
+37,Travis Head,Australia,62,2750,0,48.25,92.3,Batsman
+38,Zak Crawley,England,55,2100,0,39.62,78.2,Batsman
+39,Imam-ul-Haq,Pakistan,60,2200,0,39.29,73.5,Batsman
+40,Tom Latham,New Zealand,88,3200,0,39.51,72.1,Wicket-keeper Batsman
+41,R Ashwin,India,88,2600,220,21.30,0,Bowler
+42,Nathan Lyon,Australia,95,1100,230,25.40,0,Bowler
+43,Jack Leach,England,55,500,130,26.80,0,Bowler
+44,Ajaz Patel,New Zealand,40,400,100,28.40,0,Bowler
+45,Yasir Shah,Pakistan,58,600,180,23.10,0,Bowler

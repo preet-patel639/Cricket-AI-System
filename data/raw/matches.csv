@@ -1,0 +1,61 @@
+match_id,team1,team2,date,year,venue,winner,toss_winner,toss_decision
+1,India,Australia,2023-03-15,2023,Wankhede Stadium Mumbai,India,India,bat
+2,England,Pakistan,2023-04-10,2023,Lords Cricket Ground London,England,Pakistan,field
+3,India,Pakistan,2023-06-05,2023,Eden Gardens Kolkata,India,India,bat
+4,Australia,New Zealand,2023-07-20,2023,MCG Melbourne,Australia,New Zealand,field
+5,South Africa,England,2023-08-14,2023,Newlands Cape Town,England,South Africa,bat
+6,India,England,2023-09-02,2023,Chinnaswamy Stadium Bangalore,India,England,field
+7,West Indies,Australia,2023-10-11,2023,Providence Stadium Guyana,Australia,Australia,bat
+8,India,South Africa,2023-11-03,2023,Wankhede Stadium Mumbai,India,India,bat
+9,Pakistan,New Zealand,2023-12-01,2023,Gaddafi Stadium Lahore,Pakistan,Pakistan,field
+10,Australia,England,2022-01-15,2022,MCG Melbourne,Australia,Australia,bat
+11,India,West Indies,2022-02-20,2022,Eden Gardens Kolkata,India,West Indies,field
+12,Pakistan,South Africa,2022-03-30,2022,Gaddafi Stadium Lahore,Pakistan,Pakistan,bat
+13,England,New Zealand,2022-05-10,2022,Lords Cricket Ground London,England,England,bat
+14,India,Australia,2022-06-12,2022,Chinnaswamy Stadium Bangalore,Australia,India,field
+15,South Africa,West Indies,2022-07-25,2022,Newlands Cape Town,South Africa,South Africa,bat
+16,New Zealand,Pakistan,2022-08-18,2022,Eden Park Auckland,New Zealand,Pakistan,field
+17,India,England,2022-09-23,2022,Wankhede Stadium Mumbai,India,India,bat
+18,Australia,South Africa,2022-10-30,2022,SCG Sydney,Australia,Australia,bat
+19,Pakistan,West Indies,2022-11-15,2022,Gaddafi Stadium Lahore,Pakistan,Pakistan,bat
+20,India,New Zealand,2022-12-08,2022,Eden Gardens Kolkata,India,New Zealand,field
+21,India,Pakistan,2021-03-05,2021,Wankhede Stadium Mumbai,India,India,bat
+22,England,Australia,2021-04-18,2021,Lords Cricket Ground London,England,England,field
+23,South Africa,India,2021-05-22,2021,Newlands Cape Town,India,South Africa,bat
+24,West Indies,England,2021-06-30,2021,Providence Stadium Guyana,England,England,bat
+25,Australia,Pakistan,2021-07-15,2021,MCG Melbourne,Australia,Pakistan,field
+26,New Zealand,India,2021-08-28,2021,Eden Park Auckland,India,New Zealand,field
+27,Pakistan,England,2021-09-09,2021,Gaddafi Stadium Lahore,Pakistan,Pakistan,bat
+28,India,West Indies,2021-10-20,2021,Chinnaswamy Stadium Bangalore,India,India,bat
+29,South Africa,Australia,2021-11-11,2021,Newlands Cape Town,Australia,Australia,field
+30,India,England,2021-12-05,2021,Eden Gardens Kolkata,India,India,bat
+31,Australia,India,2020-02-10,2020,SCG Sydney,Australia,Australia,bat
+32,England,South Africa,2020-03-22,2020,Lords Cricket Ground London,England,South Africa,field
+33,India,Australia,2020-05-18,2020,Wankhede Stadium Mumbai,India,India,bat
+34,Pakistan,India,2020-06-14,2020,Gaddafi Stadium Lahore,India,Pakistan,field
+35,New Zealand,Australia,2020-07-27,2020,Eden Park Auckland,Australia,New Zealand,bat
+36,India,England,2020-09-01,2020,Chinnaswamy Stadium Bangalore,India,England,field
+37,West Indies,South Africa,2020-10-10,2020,Providence Stadium Guyana,West Indies,West Indies,bat
+38,India,New Zealand,2020-11-20,2020,Eden Gardens Kolkata,New Zealand,India,field
+39,Pakistan,England,2020-12-14,2020,Gaddafi Stadium Lahore,England,England,bat
+40,Australia,South Africa,2020-08-05,2020,MCG Melbourne,Australia,Australia,bat
+41,India,Pakistan,2019-06-16,2019,Old Trafford Manchester,India,India,bat
+42,Australia,New Zealand,2019-07-14,2019,Lords Cricket Ground London,Australia,New Zealand,field
+43,England,New Zealand,2019-07-14,2019,Lords Cricket Ground London,England,England,bat
+44,India,England,2019-06-30,2019,Edgbaston Birmingham,England,England,bat
+45,India,West Indies,2019-06-27,2019,Old Trafford Manchester,India,India,bat
+46,Pakistan,Australia,2019-06-12,2019,County Ground Taunton,Australia,Australia,field
+47,South Africa,India,2019-06-05,2019,The Oval London,India,South Africa,bat
+48,India,Bangladesh,2019-07-02,2019,Edgbaston Birmingham,India,India,bat
+49,Australia,England,2019-07-11,2019,Edgbaston Birmingham,Australia,Australia,bat
+50,India,Sri Lanka,2019-07-06,2019,Headingley Leeds,India,India,bat
+51,India,Australia,2018-09-25,2018,Wankhede Stadium Mumbai,India,India,bat
+52,England,India,2018-07-14,2018,Lords Cricket Ground London,England,India,field
+53,Australia,Pakistan,2018-03-25,2018,MCG Melbourne,Australia,Australia,bat
+54,India,South Africa,2018-02-04,2018,Newlands Cape Town,South Africa,India,field
+55,New Zealand,Pakistan,2018-01-16,2018,Eden Park Auckland,New Zealand,New Zealand,bat
+56,India,England,2018-11-22,2018,Eden Gardens Kolkata,India,England,field
+57,West Indies,India,2018-10-27,2018,Providence Stadium Guyana,India,West Indies,field
+58,Australia,New Zealand,2018-06-08,2018,SCG Sydney,Australia,Australia,bat
+59,Pakistan,South Africa,2018-04-30,2018,Gaddafi Stadium Lahore,Pakistan,Pakistan,bat
+60,India,West Indies,2018-12-22,2018,Wankhede Stadium Mumbai,India,India,bat

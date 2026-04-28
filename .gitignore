@@ -1,0 +1,33 @@
+# Virtual Environment
+venv/
+env/
+node_modules
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Build files
+dist/
+build/
+
+# Model files (optional if large)
+*.pkl
+*.joblib
+
+
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
