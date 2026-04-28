@@ -2,7 +2,8 @@
 venv/
 env/
 node_modules
-
+.env
+.env.example
 # Python cache
 __pycache__/
 *.pyc
